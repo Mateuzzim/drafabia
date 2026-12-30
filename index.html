@@ -173,6 +173,31 @@
   /* Topo no modelo da prévia aprovada */
   header.topo-modelo{padding:0;background:none;overflow:hidden}
   header.topo-modelo img{width:100%;display:block}
+
+  /* Janelas de detalhes compactas: caber em uma única tela */
+  .modal{max-height:96dvh;padding:20px 20px 20px;border-radius:24px 24px 0 0}
+  @media(min-width:700px){.modal{border-radius:24px}}
+  .modal-topo{gap:11px;align-items:center}
+  .modal-topo .icone{width:42px;height:42px}
+  .modal-topo .icone svg{width:21px;height:21px}
+  .modal h2{font-size:23px}
+  .fechar{width:32px;height:32px;font-size:17px}
+  .modal .intro{margin:11px 0 2px;font-size:13.5px;line-height:1.45}
+  .modal h3{font-size:14.5px;margin:14px 0 8px}
+  .passos{gap:8px}
+  .passos li{font-size:13.5px;line-height:1.42;gap:10px}
+  .passos li::before{width:22px;height:22px;font-size:12px}
+  .modal .aviso{padding:10px 13px;font-size:12.5px;line-height:1.45;margin-top:14px;border-radius:14px}
+  .modal a.cta{margin-top:14px;font-size:15.5px;padding:14px;border-radius:17px}
+  @media(max-height:740px){
+    .modal{padding:16px 18px 16px}
+    .modal .intro{font-size:13px}
+    .passos{gap:6px}
+    .passos li{font-size:13px;line-height:1.36}
+    .modal h3{margin:11px 0 6px}
+    .modal .aviso{margin-top:11px;padding:9px 12px}
+    .modal a.cta{margin-top:11px;padding:12px}
+  }
 </style>
 </head>
 <body>
@@ -263,10 +288,10 @@
     <h3>Como funciona</h3>
     <ol class="passos">
       <li><span><strong>Avaliação:</strong> exame da boca, da mordida e conversa sobre o que você quer corrigir.</span></li>
-      <li><span><strong>Documentação:</strong> quando necessário, radiografias e registros para estudar o caso com precisão.</span></li>
+      <li><span><strong>Documentação:</strong> sempre necessária — radiografias e registros para estudar o caso com precisão.</span></li>
       <li><span><strong>Planejamento:</strong> a Dra. Fábia apresenta o tipo de aparelho indicado para você, as etapas e a estimativa de tempo do tratamento.</span></li>
       <li><span><strong>Instalação:</strong> o aparelho é colocado no consultório, em uma sessão tranquila e sem dor.</span></li>
-      <li><span><strong>Manutenções:</strong> retornos periódicos para ajustes, acompanhamento da evolução e troca de borrachinhas, quando for o caso.</span></li>
+      <li><span><strong>Manutenções:</strong> retornos periódicos para ajustes, acompanhamento da evolução e troca de borrachinhas.</span></li>
       <li><span><strong>Contenção:</strong> ao final, o aparelho é removido e você usa uma contenção para manter os dentes na nova posição.</span></li>
     </ol>
     <p class="aviso">O tempo de tratamento varia de pessoa para pessoa e só pode ser estimado depois da avaliação. Nos primeiros dias após a instalação e os ajustes, é comum sentir uma pressão leve nos dentes.</p>
