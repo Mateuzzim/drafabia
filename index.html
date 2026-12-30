@@ -50,13 +50,13 @@
     -webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent 100%);
             mask-image:linear-gradient(to bottom,#000 88%,transparent 100%)}
   main{margin-top:24px;display:flex;flex-direction:column;gap:14px}
-  a.botao{
+  .botao{
     display:flex;align-items:center;gap:16px;text-decoration:none;color:var(--texto);
     background:#fff;border:1px solid #e3efee;border-radius:22px;padding:16px 18px;
     box-shadow:0 8px 22px rgba(7,94,117,.07);transition:transform .15s ease,box-shadow .15s ease;
   }
-  a.botao:active{transform:scale(.985)}
-  @media(hover:hover){a.botao:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(7,94,117,.13)}}
+  .botao:active{transform:scale(.985)}
+  @media(hover:hover){.botao:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(7,94,117,.13)}}
   .botao .icone{width:52px;height:52px;border-radius:50%;background:var(--aqua);
     display:flex;align-items:center;justify-content:center;flex:none}
   .botao .icone svg{width:26px;height:26px;stroke:var(--turquesa);fill:none;stroke-width:1.7;
@@ -65,16 +65,16 @@
   .botao .titulo{font-size:18px;font-weight:700;color:var(--azul)}
   .botao .descricao{font-size:14px;color:var(--suave);margin-top:2px}
   .botao .seta{color:var(--turquesa);font-size:24px;font-weight:300;flex:none}
-  a.botao.principal{
+  .botao.principal{
     background:linear-gradient(92deg,#064e63 0%,var(--turquesa) 100%);
     border:none;color:#fff;padding:20px 22px;border-radius:26px;
     box-shadow:0 16px 32px rgba(7,94,117,.30);
   }
-  a.botao.principal .icone{background:rgba(255,255,255,.16)}
-  a.botao.principal .icone svg{stroke:#fff;fill:#fff;stroke-width:0}
-  a.botao.principal .titulo{color:#fff;font-size:21px}
-  a.botao.principal .descricao{color:rgba(255,255,255,.85)}
-  a.botao.principal .seta{color:#fff}
+  .botao.principal .icone{background:rgba(255,255,255,.16)}
+  .botao.principal .icone svg{stroke:#fff;fill:#fff;stroke-width:0}
+  .botao.principal .titulo{color:#fff;font-size:21px}
+  .botao.principal .descricao{color:rgba(255,255,255,.85)}
+  .botao.principal .seta{color:#fff}
   .atendimento{
     display:flex;overflow:hidden;border-radius:24px;background:linear-gradient(120deg,var(--aqua) 0%,#f2faf9 100%);
     border:1px solid #e3efee;box-shadow:0 8px 22px rgba(7,94,117,.07);margin-top:4px;
@@ -93,7 +93,7 @@
     header{border-radius:34px;margin:0}
   }
 
-  button.botao{font:inherit;text-align:left;cursor:pointer;width:100%}
+  button.botao{font:inherit;text-align:left;cursor:pointer;width:100%;appearance:none;-webkit-appearance:none}
   .modal-fundo{position:fixed;inset:0;background:rgba(6,58,72,.55);backdrop-filter:blur(3px);
     display:none;align-items:flex-end;justify-content:center;z-index:50}
   .modal-fundo.aberto{display:flex}
